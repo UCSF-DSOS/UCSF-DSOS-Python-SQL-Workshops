@@ -13,25 +13,26 @@ The focus of the series is to help participants build practical skills through h
 1. [Note on Integrating AI Tools Into the Workshop Series](#note-on-integrating-ai-tools-into-the-workshop-series)
 2. [Note on the Workshop Coding Environment](#note-on-the-workshop-coding-environment)
 3. [Workshop Series Data and Learning Resources](#workshop-series-data-and-learning-resources)
-4. [Intro to Python Part 1: Variables, Lists, Loops, Conditionals](#intro-to-python-part-1-variables-lists-loops-conditionals)
-5. [Intro to Python Part 2: Pandas and Graphing](#intro-to-python-part-2-pandas-and-graphing)
-6. [Intro to SQL](#intro-to-sql)
-7. [Intro to Python and SQL Part 1](#intro-to-python-and-sql-part-1)
-8. [Intro to Python and SQL Part 2](#intro-to-python-and-sql-part-2)
-9. [Analyzing Covid Testing Data with Python and SQL](#analyzing-covid-testing-data-with-python-and-sql)
-10. [Python and Web APIs: Working with Dictionaries and JSON](#python-and-web-apis-working-with-dictionaries-and-json)
-11. [Image, Audio, and Video to Text Transcription with Python](#image-audio-and-video-to-text-transcription-with-python)
-12. [Image Annotation and Object Detection](#image-annotation-and-object-detection)
-13. [Python Background for Text Analysis and Natural Language Processing](#python-background-for-text-analysis-and-natural-language-processing)
-14. [Predicting COVID Test Outcome with Scikit-Learn](#predicting-covid-test-outcome-with-scikit-learn)
-15. [Document Classification with Scikit-Learn](#document-classification-with-scikit-learn)
-16. [Document Topic Modeling with Python](#document-topic-modeling-with-python)
-17. [Classification, Sentiment Analysis, and Topic Modeling Using Pre-Trained APIs](#classification-sentiment-analysis-and-topic-modeling-using-pre-trained-apis)
-18. [Sharing, Versioning, and Collaborating with Git and GitHub](#sharing-versioning-and-collaborating-with-git-and-github)
-19. [Cloud-Based SQL Database and AI Integrations](#cloud-based-sql-database-and-ai-integrations)
-20. [Citation](#citation)
-21. [Instructor](#instructor)
-22. [Upcoming Sessions](#upcoming-sessions)
+4. [Intro to Unix](#intro-to-unix)
+5. [Intro to Python Part 1: Variables, Lists, Loops, Conditionals](#intro-to-python-part-1-variables-lists-loops-conditionals)
+6. [Intro to Python Part 2: Pandas and Graphing](#intro-to-python-part-2-pandas-and-graphing)
+7. [Intro to SQL](#intro-to-sql)
+8. [Intro to Python and SQL Part 1](#intro-to-python-and-sql-part-1)
+9. [Intro to Python and SQL Part 2](#intro-to-python-and-sql-part-2)
+10. [Analyzing Covid Testing Data with Python and SQL](#analyzing-covid-testing-data-with-python-and-sql)
+11. [Python and Web APIs: Working with Dictionaries and JSON](#python-and-web-apis-working-with-dictionaries-and-json)
+12. [Image, Audio, and Video to Text Transcription with Python](#image-audio-and-video-to-text-transcription-with-python)
+13. [Image Annotation and Object Detection](#image-annotation-and-object-detection)
+14. [Python Background for Text Analysis and Natural Language Processing](#python-background-for-text-analysis-and-natural-language-processing)
+15. [Predicting COVID Test Outcome with Scikit-Learn](#predicting-covid-test-outcome-with-scikit-learn)
+16. [Document Classification with Scikit-Learn](#document-classification-with-scikit-learn)
+17. [Document Topic Modeling with Python](#document-topic-modeling-with-python)
+18. [Classification, Sentiment Analysis, and Topic Modeling Using Pre-Trained APIs](#classification-sentiment-analysis-and-topic-modeling-using-pre-trained-apis)
+19. [Sharing, Versioning, and Collaborating with Git and GitHub](#sharing-versioning-and-collaborating-with-git-and-github)
+20. [Cloud-Based SQL Database and AI Integrations](#cloud-based-sql-database-and-ai-integrations)
+21. [Citation](#citation)
+22. [Instructor](#instructor)
+23. [Upcoming Sessions](#upcoming-sessions)
 
 ---
 
@@ -52,6 +53,33 @@ This workshop series also introduces GenAI for text, image, and video analysis u
 This workshop uses a combination of hosted Jupyter notebooks and local installation to balance accessibility with long-term technical independence. Hosted environments help reduce setup barriers so we can focus on core programming, data science, and machine learning concepts, while local development builds the skills needed to manage your own tools, work offline, and maintain control over your computational environment.
 
 For more information, see [Workshop_Coding_Environment.md](https://github.com/UCSF-DSOS/UCSF-DSOS-Python-SQL-Workshops/blob/main/Workshop_Coding_Environment.md).
+
+---
+
+## Intro to Unix
+
+This workshop introduces the UNIX shell using Bash. You'll learn to navigate the file system, manipulate files and directories, search the filesystem with grep and find, write simple loops and scripts, and automate basic tasks.   
+
+This workshop is build around the [Unix Shell tutorial](https://swcarpentry.github.io/shell-novice/) from Software Carpentry.   
+
+### Key Topics
+
+Topics covered in the two hour workshop include:
+
+* Ch1: Introducing the Shell
+* Ch2: Navigating Files and Directories
+* Ch3: Working with Files and Directories
+* Ch7: Finding things
+
+Topics left for further reading include
+
+* Ch4: Pipes and Filters
+* Ch5: Loops
+* Ch6: Shell Scripts
+
+### Recording
+
+[Intro to Unix Workshop](https://media.ucsf.edu/media/unix-workshop-5-26-2020_1_1.mp4/0_7vmzn6px)
 
 ---
 
